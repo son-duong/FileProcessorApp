@@ -1,0 +1,14 @@
+C:\Users\sarty.duong\FileProcessorApp\bin\Debug\net10.0\FileProcessorApp.exe
+C:\Users\sarty.duong\FileProcessorApp\bin\Debug\net10.0\FileProcessorApp.deps.json
+C:\Users\sarty.duong\FileProcessorApp\bin\Debug\net10.0\FileProcessorApp.runtimeconfig.json
+C:\Users\sarty.duong\FileProcessorApp\bin\Debug\net10.0\FileProcessorApp.dll
+C:\Users\sarty.duong\FileProcessorApp\bin\Debug\net10.0\FileProcessorApp.pdb
+C:\Users\sarty.duong\FileProcessorApp\obj\Debug\net10.0\FileProcessorApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sarty.duong\FileProcessorApp\obj\Debug\net10.0\FileProcessorApp.AssemblyInfoInputs.cache
+C:\Users\sarty.duong\FileProcessorApp\obj\Debug\net10.0\FileProcessorApp.AssemblyInfo.cs
+C:\Users\sarty.duong\FileProcessorApp\obj\Debug\net10.0\FileProcessorApp.csproj.CoreCompileInputs.cache
+C:\Users\sarty.duong\FileProcessorApp\obj\Debug\net10.0\FileProcessorApp.dll
+C:\Users\sarty.duong\FileProcessorApp\obj\Debug\net10.0\refint\FileProcessorApp.dll
+C:\Users\sarty.duong\FileProcessorApp\obj\Debug\net10.0\FileProcessorApp.pdb
+C:\Users\sarty.duong\FileProcessorApp\obj\Debug\net10.0\FileProcessorApp.genruntimeconfig.cache
+C:\Users\sarty.duong\FileProcessorApp\obj\Debug\net10.0\ref\FileProcessorApp.dll
